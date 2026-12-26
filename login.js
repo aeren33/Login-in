@@ -1,4 +1,4 @@
-const WORKER_URL = "https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev";
+const WORKER_URL = "https://login-gate.swamhtettun33.workers.dev/";
 
 const PAGE_MAP = {
   swamhtettun: "swam.html",
