@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <h1>Account Portal</h1>
+      <p class="subtitle">အကောင့်ဝင်ရန် သို့မဟုတ် အသစ်ဖွင့်ရန်</p>
+
+      <div class="tab-row">
+        <button id="tabLogin" class="tab-btn active" type="button">Sign In</button>
+        <button id="tabRegister" class="tab-btn" type="button">Create Account</button>
+      </div>
+
+      <!-- Login Form -->
+      <div id="loginForm">
+        <div class="input-group">
+          <label for="accountInput">Username / Account</label>
+          <input type="text" id="accountInput" placeholder="Username ထည့်ပါ" autocomplete="username" />
+        </div>
+        <div class="input-group">
+          <label for="passwordInput">Password</label>
+          <input type="password" id="passwordInput" placeholder="Password ထည့်ပါ" autocomplete="current-password" />
+        </div>
+        <p id="errorMsg" class="error-msg"></p>
+        <button id="loginBtn" class="btn-primary" type="button">Sign In</button>
+      </div>
+
+      <!-- Register Form -->
+      <div id="registerForm" class="hidden">
+        <div class="input-group">
+          <label for="regUsername">Username (a-z, 0-9, _)</label>
+          <input type="text" id="regUsername" placeholder="ဥပမာ: kyawkyaw" autocomplete="username" />
+        </div>
+        <div class="input-group">
+          <label for="regDisplayName">Display Name</label>
+          <input type="text" id="regDisplayName" placeholder="ဥပမာ: Kyaw Kyaw" />
+        </div>
+        <div class="input-group">
+          <label for="regPassword">Password (min 6)</label>
+          <input type="password" id="regPassword" placeholder="Password ထည့်ပါ" autocomplete="new-password" />
+        </div>
+        <div class="input-group">
+          <label for="regPage">Dashboard Page</label>
+          <select id="regPage">
+            <option value="user.html">user.html (General)</option>
+            <option value="swam.html">swam.html</option>
+            <option value="san.html">san.html</option>
+            <option value="soe.html">soe.html</option>
+          </select>
+        </div>
+        <p id="regMsg" class="error-msg"></p>
+        <button id="registerBtn" class="btn-primary" type="button">Create Account</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

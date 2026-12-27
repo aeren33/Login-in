@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soe Win Tun - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <div class="dash-header">
+      <div>
+        <h1 id="dashTitle">မင်္ဂလာပါ, Soe Win Tun</h1>
+        <span class="badge" id="dashBadge">@soewintun</span>
+      </div>
+      <button class="btn-logout" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Account Status</h3>
+        <p style="color: #4ade80;">Active</p>
+      </div>
+      <div class="info-card">
+        <h3>Personal Page</h3>
+        <p id="dashPage">soe.html</p>
+      </div>
+      <div class="info-card">
+        <h3>Message</h3>
+        <p>သင်၏ ကိုယ်ပိုင်စာမျက်နှာမှ ကြိုဆိုပါသည်။</p>
+      </div>
+    </div>
+
+    <form id="updateForm" class="update-box">
+      <h3>Profile / Password ပြင်ဆင်ရန်</h3>
+      <div class="input-group">
+        <label for="updDisplayName">Display Name</label>
+        <input type="text" id="updDisplayName" placeholder="နာမည်အသစ်" />
+      </div>
+      <div class="input-group">
+        <label for="updPassword">New Password (မပြင်ရင် လွတ်ထားပါ)</label>
+        <input type="password" id="updPassword" placeholder="min 6 chars" />
+      </div>
+      <p id="updMsg" class="error-msg"></p>
+      <button class="btn-primary" type="submit">Save Changes</button>
+    </form>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
